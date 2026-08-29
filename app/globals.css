@@ -1,17 +1,35 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+    --background: #030a16;
+    --foreground: #4f627c;
+    --foreground2:#182332;
+    --monit-orange: #ff6320;
+    --monit-green: #09b996;
+    --monit-blue: #187cd9;
+    --monit-red: #d32053;
+    --poker-green: #064e3b;
+    --poker-darkgreen: #022c22;
+    --poker-gold: #d97706;
+    --poker-goldlight: #fbbf24;
+    --poker-table: #0f5132;
+    --poker-gradient: radial-gradient(circle, var(--poker-green), var(--poker-darkgreen));
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-foreground2: var(--foreground2);
+    --color-monit-orange: var(--monit-orange);
+    --color-monit-green: var(--monit-green);
+    --color-monit-blue: var(--monit-blue);
+    --color-monit-red: var(--monit-red);
+    --color-poker-green: var(--poker-green);
+    --color-poker-darkgreen: var(--poker-darkgreen);
+    --color-poker-gold: var(--poker-gold);
+    --color-poker-goldlight: var(--poker-goldlight);
+    --color-poker-table: var(--poker-table);
 }
-
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
@@ -20,7 +38,9 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+}
+
+.poker-table-bg {
+    background: var(--poker-gradient);
 }
